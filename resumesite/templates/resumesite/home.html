@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+{%load static %}
+<html>
+<head>
+    <title>ERA'S WEBSITE</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Draco is free PSD &amp; HTML template by @afnizarnur">
+    <meta name="author" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="{% static 'resumesite/css/kube.min.css'%}" />
+    <link rel="stylesheet" href="{% static 'resumesite/css/font-awesome.min.css'%}" />
+    <link rel="stylesheet" href="{% static 'resumesite/css/custom.min.css'%}" />
+    <link rel="shortcut icon" href="{% static 'resumesite/img/favicon.png'%}" />
+	<link href='http://fonts.googleapis.com/css?family=Playfair+Display+SC:700' rel='stylesheet' type='text/css'>
+	<link href='http://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+
+	<style>
+        body {
+        background-color: #ffe5d9;
+    }
+
+		.intro h1:before {
+			/* Edit this with your name or anything else */
+			content: 'Era Jean';
+            color:  soft cream ;
+            font-weight: 600;
+            letter-spacing: 4px;
+
+            text-shadow: 0px 1px 3px rgba(0,0,0,0.15);
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+</style>
+
+</head>
+<body>
+	<!-- Navigation -->
+	<div class="main-nav">
+		<div class="container">
+			<header class="group top-nav">
+				<div class="navigation-toggle" data-tools="navigation-toggle" data-target="#navbar-1">
+				    <span class="logo">ERA</span>
+				</div>
+			    <nav id="navbar-1" class="navbar item-nav">
+				    <ul>
+				        <li class="active"><a href="#about">About</a></li>
+				        <li><a href="#experiences">Experiences</a></li>
+				        <li><a href="#achievements">Achievements</a></li>
+				        <li><a href="#skills">Skills</a></li>
+				    </ul>
+				</nav>
+			</header>
+		</div>
+	</div>
+
+	<!-- Introduction -->
+	<div class="intro section" id="about">
+		<div class="container">
+			<p>Hi, I’m Era Jean </p>
+			<div class="units-row units-split wrap">
+				<div class="unit-20">
+					<img src="{% static 'resumesite/img/era.jpg' %}" alt="Avatar">
+				</div>
+				<div class="unit-80">
+					<h1>I lIVE IN BAYAWAN CITY<br><span id="typed"></span></h1>
+				</div>
+				<p>
+					My name is Era Jean Odang, and I am 21 years old. I am currently a third-year college student at Negros Oriental State University (NORSU). As a dedicated and motivated student, I am committed to achieving my academic goals while developing my skills in graphic design and basic web development. I am passionate about creating visually engaging designs and continuously learning new technologies.
+				</p>
+			</div>
+		</div>
+	</div>
+
+
+
+
+    <!-- Skills & Project -->
+<div class="work section second" id="experiences" style="padding: 20px 0;">
+    <div class="container" style="max-width: 900px; margin: 0 auto;">
+        <h1 style="text-align: center; margin-bottom: 30px; color: #2c3e50;">Skills & Project</h1>
+
+        <div class="skills-columns" style="display: flex; gap: 30px; flex-wrap: wrap;">
+
+            <!-- Graphic Design Column -->
+            <div class="column" style="flex: 1; min-width: 300px; background: #f8f9fa; padding: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                <h3 style="color: #e74c3c; margin-bottom: 15px; border-bottom: 2px solid #e74c3c; display: inline-block;">Graphic Design</h3>
+
+                <h4>Adobe Photoshop</h4>
+                <ul>
+                    <li>Photo editing and retouching</li>
+                    <li>Creative compositions</li>
+                </ul>
+
+                <h4>Adobe Illustrator</h4>
+                <ul>
+                    <li>Logos and vector graphics</li>
+                    <li>Illustrations</li>
+                </ul>
+
+                <h4>Adobe InDesign</h4>
+                <ul>
+                    <li>Layouts and brochures</li>
+                    <li>Publications</li>
+                </ul>
+            </div>
+
+            <!-- Technical Skills Column -->
+            <div class="column" style="flex: 1; min-width: 300px; background: #f8f9fa; padding: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                <h3 style="color: #3498db; margin-bottom: 15px; border-bottom: 2px solid #3498db; display: inline-block;">Technical Skills</h3>
+
+                <h4>Web Development</h4>
+                <ul>
+                    <li>HTML, CSS, basic Django</li>
+                    <li>Responsive website creation</li>
+                </ul>
+
+                <h4>Database</h4>
+                <ul>
+                    <li>Basic knowledge of databases</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+		</div>
+	</div>
+
+	<!-- Certification / Work -->
+<div class="award section second" id="achievements">
+    <div class="container award-container">
+        <h1>Certification / Works</h1>
+        <ul class="award-list list-flat">
+            <li>
+                <a href="https://drive.google.com/drive/folders/1yNxiNktGTPOoc4mU42-w8bhLNrpR_wcN" itemprop="url">
+                    My Works
+                </a>
+            </li>
+
+            <li>
+                <a href="https://drive.google.com/drive/folders/1UNgRmaKdH_PQEHiTXjH8k0Phtpn_Iz3E" itemprop="url">
+                    Python Cert
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<style>
+.award-container {
+    border: 2px solid #4CAF50; /* Green border */
+    border-radius: 12px;        /* Rounded corners */
+    padding: 20px;              /* Space inside the box */
+    background-color: #f9f9f9;  /* Light gray background */
+    max-width: 600px;           /* Optional: limit width */
+    margin: 20px auto;          /* Center horizontally */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Soft shadow */
+}
+
+.award-container h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-align: center;         /* Optional: center title */
+}
+
+.award-list li a {
+    text-decoration: none;
+    color: #2E7D32;             /* Dark green link */
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.award-list li a:hover {
+    color: #388E3C;             /* Slightly brighter green on hover */
+}
+</style>
+
+	</div>
+
+	<!-- Abilities -->
+<div class="skills section second" id="skills" style="padding: 20px 0; background: #f5f6fa;">
+    <div class="container" style="max-width: 800px; margin: 0 auto;">
+        <h1 style="text-align: center; margin-bottom: 30px; color: #2c3e50;">Abilities</h1>
+
+        <ul style="list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+            <li style="flex: 1 1 250px; background: #fff; padding: 15px 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; font-weight: 500;">
+                Hardworking
+            </li>
+            <li style="flex: 1 1 250px; background: #fff; padding: 15px 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; font-weight: 500;">
+                Willing to learn new technologies
+            </li>
+            <li style="flex: 1 1 250px; background: #fff; padding: 15px 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; font-weight: 500;">
+                Good time management
+            </li>
+            <li style="flex: 1 1 250px; background: #fff; padding: 15px 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; font-weight: 500;">
+                Can work independently or in a team
+            </li>
+        </ul>
+    </div>
+</div>
+		</div>
+	</div>
+
+	<!-- Quote -->
+	<div class="quote">
+		<div class="container text-centered">
+			<h1>Nothing is impossible with God.</h1>
+		</div>
+	</div>
+
+	<footer>
+		<div class="container">
+			<div class="units-row">
+			    <div class="unit-50">
+			    	<p>Personal Portfolio of Era Jean Odang</p>
+			    </div>
+			    <div class="unit-50">
+					<ul class="social list-flat right">
+						<li><a href="https://www.instagram.com/itsme_4irah" target="_blank"><i class="fa fa-instagram"></i></a></li>
+						<li><a href="https://www.facebook.com/ej.odang" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                        <a href="https://www.youtube.com/@erajeanjimenezodang9556" target="_blank"><i class="fa fa-youtube"></i></a></li>
+
+					</ul>
+			    </div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Javascript -->
+	<script src="js/jquery.min.js"></script>
+	<script src="js/typed.min.js"></script>
+    <script src="js/kube.min.js"></script>
+    <script src="js/site.js"></script>
+    <script>
+		function newTyped(){}$(function(){$("#typed").typed({
+		// Change to edit type effect
+		strings: ["far northern sky", "your galaxy", "everywhere"],
+
+		typeSpeed:90,backDelay:700,contentType:"html",loop:!0,resetCallback:function(){newTyped()}}),$(".reset").click(function(){$("#typed").typed("reset")})});
+    </script>
+</body>
+</html>
